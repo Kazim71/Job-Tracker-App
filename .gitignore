@@ -1,0 +1,18 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Laravel
+/vendor
+/storage/*.key
+.env
+bootstrap/cache/
+storage/logs/
+
+# OS stuff
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
